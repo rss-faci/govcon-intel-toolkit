@@ -1,0 +1,53 @@
+{
+  "spending_level": "awards",
+  "limit": 100,
+  "results": [
+    {
+      "internal_id": 1,
+      "Award ID": "SAMPLE0001",
+      "Recipient Name": "EXAMPLE SYSTEMS INC",
+      "Recipient UEI": "EXAMPLEUEI001",
+      "Award Amount": 48250000.0,
+      "Description": "SAMPLE ENGINEERING SUPPORT SERVICES",
+      "Start Date": "2022-03-01",
+      "End Date": "2027-02-28",
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Department of the Navy",
+      "NAICS": {"code": "541330", "description": "ENGINEERING SERVICES"},
+      "PSC": {"code": "R425", "description": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL"},
+      "generated_internal_id": "CONT_AWD_SAMPLE0001_9700_-NONE-_-NONE-"
+    },
+    {
+      "internal_id": 2,
+      "Award ID": "SAMPLE0002",
+      "Recipient Name": "PLACEHOLDER DEFENSE LLC",
+      "Recipient UEI": "EXAMPLEUEI002",
+      "Award Amount": 12100000.0,
+      "Description": "SAMPLE TEST AND EVALUATION",
+      "Start Date": "2024-06-15",
+      "End Date": "2031-06-14",
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Department of the Army",
+      "NAICS": {"code": "541330", "description": "ENGINEERING SERVICES"},
+      "PSC": {"code": "AC13", "description": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT"},
+      "generated_internal_id": "CONT_AWD_SAMPLE0002_9700_-NONE-_-NONE-"
+    },
+    {
+      "internal_id": 3,
+      "Award ID": "SAMPLE0003",
+      "Recipient Name": "EXAMPLE SYSTEMS INC",
+      "Recipient UEI": "EXAMPLEUEI001",
+      "Award Amount": 3400000.0,
+      "Description": "SAMPLE FIELD ENGINEERING",
+      "Start Date": "2023-01-10",
+      "End Date": "2026-01-09",
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Department of the Air Force",
+      "NAICS": {"code": "541330", "description": "ENGINEERING SERVICES"},
+      "PSC": {"code": "R425", "description": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL"},
+      "generated_internal_id": "CONT_AWD_SAMPLE0003_9700_-NONE-_-NONE-"
+    }
+  ],
+  "page_metadata": {"page": 1, "hasNext": false},
+  "messages": []
+}
