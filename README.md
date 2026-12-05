@@ -1,5 +1,7 @@
 # govcon-intel-toolkit
 
+[![tests](https://github.com/rss-faci/govcon-intel-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/rss-faci/govcon-intel-toolkit/actions/workflows/tests.yml)
+
 Small Python tools for federal market research, built on public government data. Each one answers a question a BD or growth team asks every week.
 
 | Tool | Layer | Question it answers | Source |
@@ -45,6 +47,21 @@ python recompetes.py --naics 541330 --agency "Department of Defense" \
 ```
 
 A contract that ends in 18 to 24 months is usually in acquisition planning now. The output is sorted by end date so the nearest windows come first. End dates are current as reported; options and extensions can move them.
+
+Sample run on December 5, 2026 (live USAspending data; figures change as agencies report):
+
+```text
+Scanned 2000 awards. 408 end within 24 months.
+Note: the scan was capped. Narrow the filters or raise --max.
+  2026-12-05      $50.6M  MANDEX INC                                N6523624F3007
+  2026-12-09     $214.4M  FALCONWOOD                                N0003922F3001
+  2026-12-14      $77.0M  SCIENCE APPLICATIONS INTERNATIONAL CORPO  N6133121F3004
+  2026-12-14      $76.3M  TRAX INTERNATIONAL CORPORATION            W51EW726FA003
+  2026-12-15      $90.5M  RAYTHEON COMPANY                          FA872322F6012
+  ...
+```
+
+Among the 2,000 largest DoW engineering services awards since December 2021, about one in five reaches its current end date within two years.
 
 **Open notices for one NAICS code, staged as a pipeline**
 
