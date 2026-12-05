@@ -61,7 +61,7 @@ Note: the scan was capped. Narrow the filters or raise --max.
   ...
 ```
 
-Among the 2,000 largest DoW engineering services awards since December 2021, about one in five reaches its current end date within two years.
+Among the 2,000 largest DoW engineering services awards with activity since December 2021, about one in five reaches its current end date within two years.
 
 **Open notices for one NAICS code, staged as a pipeline**
 
